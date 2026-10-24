@@ -1,0 +1,11 @@
+{
+  "%n tasks": { "one": "%n task", "other": "%n tasks" },
+  "%n critical": { "one": "%n critical", "other": "%n critical" },
+  "%n days": { "one": "%n day", "other": "%n days" },
+  "Deleted %n tasks": { "one": "Deleted %n task", "other": "Deleted %n tasks" },
+  "Baseline set for %n tasks": { "one": "Baseline set for %n task", "other": "Baseline set for %n tasks" },
+  "Imported %n tasks from Microsoft Project": { "one": "Imported %n task from Microsoft Project", "other": "Imported %n tasks from Microsoft Project" },
+  "Float: can slip %n working days without moving the finish": { "one": "Float: can slip %n working day without moving the finish", "other": "Float: can slip %n working days without moving the finish" },
+  "Finishing %n working days late": { "one": "Finishing %n working day late", "other": "Finishing %n working days late" },
+  "Finishing %n working days early": { "one": "Finishing %n working day early", "other": "Finishing %n working days early" }
+}

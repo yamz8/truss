@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=truss
+Comment=Construction schedules: critical path, baseline vs actual, and a 3-week look-ahead
+Comment[da]=Byggetidsplaner: kritisk vej, basisplan mod faktisk og en 3-ugers plan
+Exec=truss open %f
+Icon=truss
+Terminal=false
+Categories=Office;ProjectManagement;
+Keywords=schedule;gantt;construction;critical path;look-ahead;MS Project;
+StartupWMClass=truss
